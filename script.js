@@ -1,3 +1,5 @@
+// Creating App that the user can print his input underneath the button...
+
 Vue.createApp({
   data() {
     return {
@@ -14,3 +16,4 @@ Vue.createApp({
     },
   },
 }).mount("#app");
+
