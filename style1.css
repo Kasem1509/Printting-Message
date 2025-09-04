@@ -8,7 +8,7 @@ body {
 #app {
   display: grid;
   place-items: center;
-  height: 450px;
+  height: auto;
   border: 3px solid gray;
   background-color: beige;
   margin: auto;
@@ -30,3 +30,4 @@ button {
   font-size: larger;
   cursor: pointer;
 }
+
